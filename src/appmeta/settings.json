@@ -1,0 +1,68 @@
+{
+  "format_version": 1,
+  "version": 3,
+  "fields": {
+    "player_names": {
+      "label": "Player names",
+      "description": "Comma-separated, in the order the bar goes round, e.g. Anna, Bob, Chris. Latin letters only: the bar's fonts are ASCII. Empty: P1, P2, ...",
+      "type": "string",
+      "default": "",
+      "max_length": 200
+    },
+    "glass_names": {
+      "label": "Drinks",
+      "description": "Comma-separated, e.g. Guinness, Heineken, Stella: the bar names them at the reveal. Empty: bottles A, B, C.",
+      "type": "string",
+      "default": "",
+      "max_length": 200,
+      "sensitive": true
+    },
+    "pour_mode": {
+      "label": "Who shuffles",
+      "description": "Every game starts with a shuffle of the drinks into the glasses, shown on the back screen only.",
+      "type": "enum",
+      "default": "everyone",
+      "options": [
+        {
+          "value": "host",
+          "label": "Host (the host knows everything)"
+        },
+        {
+          "value": "everyone",
+          "label": "2 people (everyone plays)"
+        }
+      ]
+    },
+    "players": {
+      "label": "Players (when no names)",
+      "type": "integer",
+      "default": 4,
+      "min": 1,
+      "max": 12,
+      "step": 1
+    },
+    "glasses": {
+      "label": "Glasses",
+      "type": "integer",
+      "default": 5,
+      "min": 2,
+      "max": 12,
+      "step": 1
+    },
+    "taste_timer": {
+      "label": "Tasting timer",
+      "description": "Only a guide, nothing is forced: it beeps at zero and counts on, and Start opens the vote whenever you are ready. The wheel adds or takes 30 s.",
+      "type": "boolean",
+      "default": true
+    },
+    "taste_minutes": {
+      "label": "Tasting time per glass, minutes",
+      "description": "Where the timer starts.",
+      "type": "integer",
+      "default": 5,
+      "min": 1,
+      "max": 30,
+      "step": 1
+    }
+  }
+}
