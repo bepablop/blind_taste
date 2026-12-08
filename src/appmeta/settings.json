@@ -11,7 +11,7 @@
     },
     "glass_names": {
       "label": "Drinks",
-      "description": "Comma-separated, e.g. Guinness, Heineken, Stella: the bar names them at the reveal. Empty: bottles A, B, C.",
+      "description": "Comma-separated, e.g. Lager, Stout, IPA: the bar names them at the reveal. Empty: bottles A, B, C.",
       "type": "string",
       "default": "",
       "max_length": 200,

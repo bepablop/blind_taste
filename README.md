@@ -8,7 +8,7 @@ At the end the bar reveals the places from the last one up, with the drink's nam
 
 Names of the players and the drinks go into the settings, and the game is saved after every step, so it survives leaving the app.
 
-![Blind Taste on the BUSY Bar](screenshots/front-rate@8x.png)
+![Blind Taste on the BUSY Bar](screenshots/front-taste@8x.png)
 
 ## Settings
 
